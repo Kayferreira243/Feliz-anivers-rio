@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz aniversário!!!💖</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(180deg, #ffd9ec, #ffeef7, #fff6fb);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+      overflow-x: hidden;
+    }
+
+      {
+      .nota-final {
+        margin-top: 25px;
+        padding: 10px 14px;
+        border-radius: 12px;
+        background: #fff7fb;
+        border: 1px solid #ffb3d1;
+        font-size: 0.85rem;
+        line-height: 1.3;
+        max-width: 420px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
+    .container {
+      color: #7a5570;
+      width: 100%;
+      max-width: 800px;
+      background: rgba(255, 255, 255, 0.88);
+      border-radius: 35px;
+      padding: 50px 35px;
+      text-align: center;
+      border: 4px solid #ffd0e5;
+      box-shadow: 0 15px 40px rgba(255, 120, 170, 0.2);
+      animation: surgir 1s ease;
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      color: #ff4f95;
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .frase {
+      color: #7a5570;
+      font-size: 1.15rem;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+
+    .destaque {
+      margin-top: 35px;
+      font-size: 2rem;
+      color: #ff4f95;
+      font-weight: bold;
+    }
+
+    .presentes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 25px;
+      margin-top: 35px;
+    }
+
+    .presente {
+      background: #fff4fa;
+      border-radius: 28px;
+      padding: 20px;
+      border: 3px solid #ffd2e7;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .presente:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 10px 25px rgba(255, 120, 170, 0.2);
+    }
+
+    .caixa {
+      width: 90px;
+      height: 90px;
+      background: linear-gradient(135deg, #ff8fbc, #ffb6d5);
+      border-radius: 25px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 2.5rem;
+      box-shadow: 0 8px 20px rgba(255, 120, 170, 0.25);
+    }
+
+    .presente h2 {
+      color: #ff5e9c;
+      margin-bottom: 10px;
+    }
+
+    .presente p {
+      color: #7d6b75;
+      font-size: 0.95rem;
+    }
+
+    .foto-presente {
+      display: none;
+      margin-top: 18px;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 18px;
+      animation: surgir 0.5s ease;
+    }
+
+    .mensagem-final {
+      display: none;
+      margin-top: 18px;
+      color: #ff4f95;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    .rodape {
+      margin-top: 40px;
+      color: #b06c8e;
+      font-size: 1rem;
+    }
+
+    .coracao {
+      position: fixed;
+      font-size: 20px;
+      animation: subir 6s linear infinite;
+      opacity: 0.7;
+      pointer-events: none;
+    }
+
+    @keyframes surgir {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes subir {
+      from {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+
+      to {
+        transform: translateY(-120px);
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Feliz aniversário, amigaaaa 🎀</h1>
+
+    <p class="frase">
+      Hoje é um dia muito especial, porque é o dia de uma das pessoas mais incríveis que eu tive a oportunidade de
+      conhecer💖
+    </p>
+
+    <p class="frase">
+      Obrigada por todas as conversas aleatórias, surtos, risadas que não faziam sentido nenhum e momentos em que a
+      gente claramente deveria estar fazendo algo produtivo… mas escolheu não fazer. Eu espero que esse novo ciclo
+      venha cheio de coisas boas: amor, felicidade, dinheiro (principalmente dinheiro 💅) e também espero que você
+      continue sendo essa pessoa única e completamente especial. E que a vida te dê tudo que você merece… e um pouco
+      mais✨
+    </p <p class="frase">
+    E como toda princesa merece ser mimada...
+    </p>
+
+    <div class="destaque">
+      Abra seu presente 🎁
+    </div>
+
+    <div class="presentes">
+
+      <div class="presente" onclick="abrirPresente('foto1','msg1','Presente 1')">
+
+        <div class="caixa">🎁</div>
+
+        <h2>Escolha esse 💖</h2>
+
+        <p>
+          Clique aqui para descobrir sua surpresa.
+        </p>
+
+        <img id="foto1" class="foto-presente" src="Imagem 3.jpg" alt="presente 1" />
+
+        <div id="msg1" class="mensagem-final">
+          você escolheu sabiamente 🎀
+        </div>
+
+      </div>
+
+      <div class="presente" onclick="abrirPresente('foto2','msg2','Presente 2')">
+
+        <div class="caixa">🎀</div>
+
+        <h2>Ou talvez esse 🎂</h2>
+
+        <p>
+          Talvez esse seja o presente perfeito...
+        </p>
+
+        <img id="foto2" class="foto-presente" src="Imagem 4.jfif" alt="presente 2" />
+
+        <div id="msg2" class="mensagem-final">
+          escolha de princesa 💕
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="rodape">
+      feito com muito amor só pra você 🩷
+    </div>
+
+    <div class="nota-final">
+
+      E só pra avisar: o presente físico não vai chegar exatamente hoje 😭<br>
+      mas ele vem no próximo mês.
+    </div>
+
+  </div>
+
+  <script>
+
+    let presenteEscolhido = false;
+
+    function criarCoracao() {
+
+      const coracao = document.createElement('div');
+
+      coracao.classList.add('coracao');
+
+      coracao.innerHTML = '💖';
+
+      coracao.style.left =
+        Math.random() * window.innerWidth + 'px';
+
+      coracao.style.animationDuration =
+        (Math.random() * 3 + 3) + 's';
+
+      document.body.appendChild(coracao);
+
+      setTimeout(() => {
+        coracao.remove();
+      }, 6000);
+    }
+
+    setInterval(criarCoracao, 500);
+
+    async function abrirPresente(fotoId, msgId, escolha) {
+
+      if (presenteEscolhido) return;
+
+      presenteEscolhido = true;
+
+      const foto = document.getElementById(fotoId);
+      const mensagem = document.getElementById(msgId);
+
+      foto.style.display = 'block';
+      mensagem.style.display = 'block';
+
+      await fetch('https://formspree.io/f/xwvyrqde', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          presente: escolha
+        })
+      });
+
+    }
+
+  </script>
+
+</body>
+
+</html>
